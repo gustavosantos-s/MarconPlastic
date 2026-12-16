@@ -505,7 +505,10 @@ footer{align-items:center;border-top:1px solid var(--hair);padding-block:1.5rem;
 
   // video: show only when it can play; the gradient ground stays otherwise
   var vid = $('#vid');
-  vid.addEventListener('canplay', function(){vid.classList.add('on'); var p = vid.play(); if(p && p.catch) p.catch(function(){});});
+  var showVid = function(){vid.classList.add('on'); var p = vid.play(); if(p && p.catch) p.catch(function(){});};
+  // the video may already be playable before this script runs (cached file), so check the state as well as the events
+  if(vid.readyState >= 2) showVid();
+  ['loadeddata','canplay','playing'].forEach(function(e){vid.addEventListener(e, showVid)});
 
   // word-by-word reveal
   var rev = $('#reveal');
