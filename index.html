@@ -39,6 +39,9 @@ a{color:inherit}
 .top>*{pointer-events:auto}
 .logo{display:flex;align-items:center;gap:.65rem;font-weight:700;font-size:1.05rem;text-transform:uppercase;text-decoration:none;color:#aeaaaa;line-height:.9;letter-spacing:0}
 .logo__mark{width:2.2rem;height:2.2rem;flex:none}
+.top--m{mix-blend-mode:normal;z-index:51}
+.top--m>*{pointer-events:none}
+.top--m .logo>span{visibility:hidden}
 .logo small{display:block;font-size:.6875rem;font-weight:700;opacity:.7;margin-top:.25rem}
 .pill{width:min(24.4vw,340px);min-width:190px;background:none;border:0;padding:0;font:inherit;color:#aeaaaa;cursor:pointer;text-align:left}
 .pill__track{position:relative;height:1px;background:rgba(255,255,255,.18);margin:0 1.25rem}
@@ -271,8 +274,9 @@ footer{align-items:center;border-top:1px solid var(--hair);padding-block:1.5rem;
 </head>
 <body>
 
+<div class="top wrap top--m" aria-hidden="true"><span class="logo"><svg class="logo__mark" viewBox="0 0 64 64"><path d="M20 45V21l12 15 12-15v24" fill="none" stroke="#f18010" stroke-width="6" stroke-linecap="square" stroke-miterlimit="8"/></svg><span>Marconplast<small>Plásticos &amp; Moldes</small></span></span></div>
 <header class="top wrap">
-  <a class="logo" href="#inicio"><svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M23 6H8v52h15M41 6h15v52H41" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="square"/><path d="M20 45V21l12 15 12-15v24" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="square" stroke-miterlimit="8"/></svg><span>Marconplast<small>Plásticos &amp; Moldes</small></span></a>
+  <a class="logo" href="#inicio"><svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M23 6H8v52h15M41 6h15v52H41" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="square"/></svg><span>Marconplast<small>Plásticos &amp; Moldes</small></span></a>
   <button class="pill" id="pill" type="button" aria-haspopup="dialog" aria-controls="menu">
     <div class="pill__track"><div class="pill__bar" id="bar"></div></div>
     <div class="pill__row"><span class="label" id="where">Início</span><span class="pill__icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
