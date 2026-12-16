@@ -6,6 +6,7 @@
 <meta name="description" content="Marconplast: peças plásticas injetadas e moldes metálicos de injeção.">
 <style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Marconplast</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=TASA+Orbiter:wght@400;500;600;700&display=swap">
 <style>
 /* Layout: one long scroll-driven column of full-height sticky scenes, alternating near-black and stone grounds; type does the heavy lifting, one orange. Single dark look by choice (Composites system). */
@@ -36,7 +37,8 @@ a{color:inherit}
 /* Header */
 .top{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding-block:1.25rem;mix-blend-mode:difference;pointer-events:none}
 .top>*{pointer-events:auto}
-.logo{font-weight:700;font-size:1.05rem;text-transform:uppercase;text-decoration:none;color:#aeaaaa;line-height:.9;letter-spacing:0}
+.logo{display:flex;align-items:center;gap:.65rem;font-weight:700;font-size:1.05rem;text-transform:uppercase;text-decoration:none;color:#aeaaaa;line-height:.9;letter-spacing:0}
+.logo__mark{width:2.2rem;height:2.2rem;flex:none}
 .logo small{display:block;font-size:.6875rem;font-weight:700;opacity:.7;margin-top:.25rem}
 .pill{width:min(24.4vw,340px);min-width:190px;background:none;border:0;padding:0;font:inherit;color:#aeaaaa;cursor:pointer;text-align:left}
 .pill__track{position:relative;height:1px;background:rgba(255,255,255,.18);margin:0 1.25rem}
@@ -255,7 +257,9 @@ a{color:inherit}
 .note{margin-top:1rem;color:var(--strong)}
 @media (max-width:820px){.contact__grid{grid-template-columns:1fr}}
 
-footer{border-top:1px solid var(--hair);padding-block:1.5rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;font-size:.875rem;color:var(--muted)}
+.flogo{display:flex;align-items:center;gap:.75rem}
+.flogo svg{width:2rem;height:2rem;flex:none}
+footer{align-items:center;border-top:1px solid var(--hair);padding-block:1.5rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;font-size:.875rem;color:var(--muted)}
 
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -268,7 +272,7 @@ footer{border-top:1px solid var(--hair);padding-block:1.5rem;display:flex;flex-w
 <body>
 
 <header class="top wrap">
-  <a class="logo" href="#inicio">Marconplast<small>Plásticos &amp; Moldes</small></a>
+  <a class="logo" href="#inicio"><svg class="logo__mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M23 6H8v52h15M41 6h15v52H41" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="square"/><path d="M20 45V21l12 15 12-15v24" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="square" stroke-miterlimit="8"/></svg><span>Marconplast<small>Plásticos &amp; Moldes</small></span></a>
   <button class="pill" id="pill" type="button" aria-haspopup="dialog" aria-controls="menu">
     <div class="pill__track"><div class="pill__bar" id="bar"></div></div>
     <div class="pill__row"><span class="label" id="where">Início</span><span class="pill__icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
@@ -487,7 +491,7 @@ footer{border-top:1px solid var(--hair);padding-block:1.5rem;display:flex;flex-w
 </section>
 </main>
 
-<footer class="wrap"><span>Marconplast · Plásticos &amp; Moldes · textos e números de exemplo</span><span>Peças injetadas · Moldes de injeção</span></footer>
+<footer class="wrap"><span class="flogo"><svg class="flogo__mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M23 6H8v52h15M41 6h15v52H41" fill="none" stroke="#aeaaaa" stroke-width="5" stroke-linecap="square"/><path d="M20 45V21l12 15 12-15v24" fill="none" stroke="#f18010" stroke-width="6" stroke-linecap="square" stroke-miterlimit="8"/></svg><span>Marconplast · Plásticos &amp; Moldes · textos e números de exemplo</span></span><span>Peças injetadas · Moldes de injeção</span></footer>
 
 <script>
 (function(){
